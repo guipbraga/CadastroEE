@@ -1,0 +1,6 @@
+com\mycompany\cadastroee\ServletProdutoFC.class
+com\mycompany\cadastroee\ProdutoFacade.class
+com\mycompany\cadastroee\resources\JakartaEE10Resource.class
+com\mycompany\cadastroee\ProdutoFacadeLocal.class
+com\mycompany\cadastroee\Produto.class
+com\mycompany\cadastroee\JakartaRestConfiguration.class
